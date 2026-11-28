@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#05050f"/>
+      <stop offset="55%" stop-color="#0a0a1a"/>
+      <stop offset="100%" stop-color="#0f0f22"/>
+    </linearGradient>
+    <linearGradient id="name" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="35%" stop-color="#06b6d4"/>
+      <stop offset="70%" stop-color="#ec4899"/>
+      <stop offset="100%" stop-color="#f59e0b"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#06b6d4"/>
+      <stop offset="100%" stop-color="#ec4899"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <circle cx="980" cy="140" r="180" fill="#4f46e5" opacity=".18"/>
+  <circle cx="1080" cy="420" r="220" fill="#ec4899" opacity=".12"/>
+  <circle cx="160" cy="500" r="160" fill="#06b6d4" opacity=".1"/>
+  <rect x="60" y="60" width="1080" height="510" rx="36" fill="#0a0a1a" stroke="#ffffff14"/>
+  <text x="100" y="250" fill="url(#name)" font-family="Syne, Arial, sans-serif" font-size="72" font-weight="800">Suleman Hassan</text>
+  <text x="100" y="330" fill="url(#accent)" font-family="DM Sans, Arial, sans-serif" font-size="36" font-weight="600">Flutter Developer · Islamabad</text>
+  <text x="100" y="420" fill="#94a3b8" font-family="DM Sans, Arial, sans-serif" font-size="28">30+ apps shipped · Clean architecture · Pixel-perfect UI</text>
+</svg>
