@@ -4,7 +4,7 @@ export const profile = {
   name: 'Suleman Hassan',
   initials: 'SH',
   avatar: '/avatar.jpg',
-  oneLiner: '3 years shipping Flutter apps for startups & growing teams',
+  oneLiner: '4+ years shipping Flutter apps for startups & growing teams',
   roleLead: 'Flutter & Web Developer building',
   roleHighlightA: 'fast',
   roleHighlightB: 'pixel-sharp',
@@ -39,7 +39,7 @@ export const profile = {
 
 export const stats = [
   {
-    value: '3+',
+    value: '4+',
     label: 'Years shipping',
     hint: 'Flutter + web product work',
     accent: 'blue',
